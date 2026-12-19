@@ -5,7 +5,10 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start"
+    "start": "next start",
+    "dev:wasm": "node scripts/next-wasm.mjs dev",
+    "build:wasm": "node scripts/next-wasm.mjs build",
+    "start:wasm": "node scripts/next-wasm.mjs start"
   },
   "dependencies": {
     "next": "16.5.3",
@@ -13,6 +16,7 @@
     "react-dom": "19.3.1"
   },
   "devDependencies": {
+    "@next/swc-wasm-nodejs": "16.5.3",
     "@types/node": "^24",
     "@types/react": "^19",
     "@types/react-dom": "^19",
